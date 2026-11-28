@@ -1,0 +1,438 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Mohammed Faiz Nalakath</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: left-aligned editorial column. Hero pairs the intro with a forecast-vs-actual illustration; projects follow as differently shaped blocks, then CV sections. */
+:root {
+  --bg: #F2F5F3;
+  --surface: #E5ECE9;
+  --fg: #13211E;
+  --muted: #4B5E59;
+  --line: #C6D2CE;
+  --accent: #0B5F73;
+  --accent-fg: #FFFFFF;
+  --signal: #B4561A;
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0D1513; --surface: #16211E; --fg: #E3ECE9; --muted: #9BB0AA; --line: #2A3A36;
+    --accent: #5CC4D8; --accent-fg: #06222A; --signal: #F0975A; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0D1513; --surface: #16211E; --fg: #E3ECE9; --muted: #9BB0AA; --line: #2A3A36;
+  --accent: #5CC4D8; --accent-fg: #06222A; --signal: #F0975A; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 20px 56px;
+}
+.wrap { max-width: 1040px; margin: 0 auto; }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.1; margin: 0; text-wrap: balance; }
+p { margin: 0; max-width: 65ch; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.label {
+  font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--muted);
+}
+
+/* top bar */
+.top { display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; align-items: baseline; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.top .mark { font-family: var(--font-display); font-weight: 700; font-size: 18px; }
+.top nav { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.top nav a { color: var(--fg); text-decoration: none; font-size: 14px; }
+.top nav a:hover { color: var(--accent); text-decoration: underline; }
+
+/* hero */
+.hero { display: grid; gap: 40px; padding-block: 56px 64px; grid-template-columns: minmax(0, 1fr); align-items: center; }
+@media (min-width: 880px) { .hero { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 56px; } }
+.hero h1 { font-size: clamp(2.5rem, 7vw, 4.4rem); font-weight: 700; letter-spacing: -0.02em; margin-top: 14px; }
+.hero .lead { font-family: var(--font-display); font-size: clamp(1.2rem, 2.6vw, 1.6rem); font-weight: 500; margin-top: 18px; max-width: 28ch; color: var(--accent); }
+.hero .intro { margin-top: 18px; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; align-items: center; }
+.btn {
+  font: inherit; font-weight: 600; font-size: 15px; cursor: pointer;
+  background: var(--accent); color: var(--accent-fg); border: 2px solid var(--accent);
+  padding: 10px 18px; border-radius: 6px; text-decoration: none; display: inline-block;
+}
+.btn.ghost { background: transparent; color: var(--accent); }
+.mail { font-family: var(--font-mono); font-size: 14px; color: var(--muted); margin-top: 14px; user-select: all; overflow-wrap: anywhere; }
+
+.chart { background: var(--surface); border-radius: 10px; padding: 18px 16px 14px; }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; max-width: none; }
+.chart .grid { stroke: var(--line); stroke-width: 1; fill: none; }
+.chart .split { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 4; fill: none; }
+.chart .actual { stroke: var(--fg); stroke-width: 1.6; fill: none; stroke-linejoin: round; }
+.chart .fcast { stroke: var(--accent); stroke-width: 2.2; fill: none; stroke-linejoin: round; }
+.chart text { font-family: var(--font-mono); font-size: 10.5px; fill: var(--muted); }
+.chart .note { fill: var(--signal); }
+.chart .dot { fill: var(--signal); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 8px; padding: 0; list-style: none; font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+.legend i { display: inline-block; width: 18px; height: 3px; vertical-align: middle; margin-right: 6px; border-radius: 2px; }
+
+/* sections */
+section { padding-block: 56px; border-top: 1px solid var(--line); }
+section > h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-top: 8px; letter-spacing: -0.01em; }
+.sec-intro { margin-top: 14px; color: var(--muted); }
+
+/* project 1 */
+.proj { margin-top: 40px; }
+.proj + .proj { margin-top: 56px; padding-top: 40px; border-top: 1px dashed var(--line); }
+.proj h3 { font-size: clamp(1.4rem, 3vw, 2rem); letter-spacing: -0.01em; }
+.proj .meta { margin-top: 8px; }
+.proj .sum { margin-top: 16px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; padding: 0; list-style: none; }
+.tags li { font-family: var(--font-mono); font-size: 12.5px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; color: var(--muted); }
+
+.facts { display: grid; gap: 28px 40px; margin-top: 28px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.facts h4 { margin: 0 0 8px; }
+.facts p { color: var(--muted); font-size: 15px; }
+.facts p strong { color: var(--fg); font-weight: 600; }
+
+.splitbar { display: flex; margin-top: 12px; border-radius: 6px; overflow: hidden; font-family: var(--font-mono); font-size: 12px; }
+.splitbar span { padding: 8px 10px; white-space: nowrap; overflow: hidden; }
+.splitbar .tr { flex: 70; background: var(--accent); color: var(--accent-fg); }
+.splitbar .va { flex: 15; background: var(--surface); color: var(--fg); border-left: 2px solid var(--bg); }
+.splitbar .te { flex: 15; background: var(--surface); color: var(--fg); border-left: 2px solid var(--bg); }
+.splitnote { font-size: 13px; color: var(--muted); margin-top: 8px; }
+
+.tablewrap { overflow-x: auto; margin-top: 32px; border: 1px solid var(--line); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14.5px; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 500; background: var(--surface); }
+td.model { font-weight: 600; white-space: nowrap; }
+td .win { color: var(--accent); font-weight: 600; }
+
+.finding {
+  margin-top: 28px; padding: 18px 20px; background: var(--surface); border-radius: 8px;
+  border-left: 4px solid var(--signal); max-width: 70ch;
+}
+.finding p { max-width: none; }
+.finding .label { color: var(--signal); margin-bottom: 6px; display: block; }
+
+/* project 2 and 3 */
+.twocol { display: grid; gap: 28px 48px; margin-top: 20px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .twocol { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } }
+.roles { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.roles li { padding: 12px 14px; border: 1px solid var(--line); border-radius: 8px; }
+.roles b { font-family: var(--font-display); font-size: 17px; display: block; }
+.roles span { color: var(--muted); font-size: 14.5px; }
+.checks { margin: 0; padding-left: 20px; display: grid; gap: 8px; color: var(--muted); }
+.checks li::marker { color: var(--accent); }
+.checks strong { color: var(--fg); font-weight: 600; }
+
+/* experience, education */
+.timeline { margin-top: 32px; display: grid; gap: 28px; }
+.entry { display: grid; gap: 6px 36px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .entry { grid-template-columns: 200px minmax(0, 1fr); } }
+.entry .when { font-family: var(--font-mono); font-size: 13px; color: var(--muted); padding-top: 4px; }
+.entry h3 { font-size: 1.25rem; }
+.entry .where { color: var(--muted); margin-top: 2px; }
+.entry ul { margin: 12px 0 0; padding-left: 20px; display: grid; gap: 6px; color: var(--muted); max-width: 70ch; }
+.entry p.txt { margin-top: 10px; color: var(--muted); }
+
+.skills { margin-top: 32px; display: grid; gap: 22px 40px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) { .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.skills h3 { font-size: 1rem; font-family: var(--font-mono); font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+.skills p { margin-top: 6px; color: var(--muted); }
+
+.contact .big { font-family: var(--font-display); font-size: clamp(1.4rem, 4.5vw, 2.4rem); font-weight: 700; margin-top: 18px; overflow-wrap: anywhere; user-select: all; }
+footer { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn { transition: background-color .15s, color .15s; }
+  .btn:hover { background: transparent; color: var(--accent); }
+  .btn.ghost:hover { background: var(--accent); color: var(--accent-fg); }
+}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <span class="mark">Mohammed Faiz Nalakath</span>
+    <nav aria-label="Sections">
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <span class="label">Data science &middot; Exeter, UK</span>
+        <h1>Mohammed Faiz Nalakath</h1>
+        <p class="lead">Forecasting models and database-driven apps, built end to end.</p>
+        <p class="intro">MSc Advanced Data Science graduate from the University of Exeter, with a First Class BSc in Computer Science. My dissertation tested AI workload prediction for energy-efficient data centres on Google and Alibaba cluster traces. I also build full applications for real users, and I currently work in a high-volume logistics operation at Amazon.</p>
+        <div class="actions">
+          <a class="btn" href="#work">See projects</a>
+          <button class="btn ghost" type="button" id="copy-mail">Copy email</button>
+        </div>
+        <p class="mail" id="mail-text">nmohammedfaiz01@gmail.com</p>
+      </div>
+
+      <figure class="chart" style="margin:0">
+        <ul class="legend">
+          <li><i style="background:var(--fg)"></i>actual load</li>
+          <li><i style="background:var(--accent)"></i>forecast</li>
+        </ul>
+        <svg id="chart" viewBox="0 0 520 230" role="img" aria-label="Illustration of a workload forecast following actual load, with a short spike in the test period that the forecast misses"></svg>
+        <figcaption>Illustration of the dissertation setup: a chronological 70/15/15 split, and a rare spike that a forecast misses. Drawn for this page, not real trace data.</figcaption>
+      </figure>
+    </div>
+
+    <section id="work" aria-labelledby="work-h">
+      <span class="label">Projects</span>
+      <h2 id="work-h">Selected work</h2>
+
+      <article class="proj">
+        <h3>AI-based workload prediction for energy efficiency in data centres</h3>
+        <p class="label meta">MSc dissertation &middot; University of Exeter &middot; 2026</p>
+        <p class="sum">A reproducible forecasting pipeline that tests whether workload prediction can support proactive, energy-aware resource allocation, built on two real cluster datasets and evaluated against a static-capacity baseline.</p>
+        <ul class="tags" aria-label="Technologies">
+          <li>Python</li><li>PyTorch</li><li>Pandas</li><li>NumPy</li><li>Statsmodels</li><li>Hugging Face</li><li>Chronos</li><li>Matplotlib</li><li>Git</li>
+        </ul>
+
+        <div class="facts">
+          <div>
+            <h4 class="label">Data</h4>
+            <p>Google Borg 2019 CPU and memory traces, and Alibaba GPU Cluster 2020 CPU and GPU traces. Cleaning, five-minute aggregation, scaling, then chronological splits so the test period always comes after training.</p>
+            <div class="splitbar" role="img" aria-label="Chronological split: 70 percent train, 15 percent validation, 15 percent test">
+              <span class="tr">train 70%</span><span class="va">val 15%</span><span class="te">test 15%</span>
+            </div>
+            <p class="splitnote">time runs left to right</p>
+          </div>
+          <div>
+            <h4 class="label">Evaluation</h4>
+            <p>Mean absolute error (MAE), RMSE and SMAPE, plus a separate look at the 95th percentile: how each model behaves in <strong>spikes</strong> compared with <strong>calm</strong> periods.</p>
+            <h4 class="label" style="margin-top:22px">Provisioning simulation</h4>
+            <p>A quantile-based provisioning simulation against a <strong>46-server static baseline</strong>, to examine how much capacity could be saved against the number of SLA violations it causes.</p>
+          </div>
+        </div>
+
+        <div class="tablewrap">
+          <table>
+            <thead><tr><th>Model</th><th>Family</th><th>Outcome</th></tr></thead>
+            <tbody>
+              <tr><td class="model">Naive persistence</td><td>Baseline</td><td>Reference point</td></tr>
+              <tr><td class="model">ARIMA</td><td>Statistical</td><td>Compared on all four series</td></tr>
+              <tr><td class="model">LSTM</td><td>Recurrent</td><td>Compared on all four series</td></tr>
+              <tr><td class="model">GRU</td><td>Recurrent</td><td><span class="win">Best on Alibaba CPU and GPU</span></td></tr>
+              <tr><td class="model">PatchTST</td><td>Transformer</td><td>Compared on all four series</td></tr>
+              <tr><td class="model">Chronos-t5-small</td><td>Zero-shot foundation model</td><td><span class="win">Lowest Borg MAE</span>: 0.510 CPU, 0.253 memory</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="finding">
+          <span class="label">What it found</span>
+          <p>The best model depended on the dataset. Rare spikes stayed hard to forecast for every approach, so predictive scaling needs reactive safeguards or reserve capacity beside it. The same predictive-analytics approach carries over to demand forecasting in other settings, such as healthcare activity.</p>
+        </div>
+      </article>
+
+      <article class="proj">
+        <h3>FASCTrack</h3>
+        <p class="label meta">College management system &middot; Fathima Arts and Science College &middot; self-built</p>
+        <p class="sum">A database-driven web application that lets a college track attendance, classes, assignments and marks in one place, with a separate view and set of permissions for each kind of user.</p>
+        <div class="twocol">
+          <ul class="roles">
+            <li><b>Students</b><span>Sign in, check attendance and marks, submit assignments.</span></li>
+            <li><b>Teachers</b><span>Record attendance, set and evaluate assignments, enter marks.</span></li>
+            <li><b>Administrators</b><span>Manage accounts, classes and academic records.</span></li>
+          </ul>
+          <ul class="checks">
+            <li><strong>Authentication</strong> and role-based workflows</li>
+            <li><strong>Attendance</strong> tracking and academic record management</li>
+            <li><strong>Assignment submission</strong>, marks entry and evaluation</li>
+            <li>Relational <strong>SQLite</strong> structures with REST-style routes</li>
+            <li>Version-controlled with <strong>Git</strong> throughout</li>
+          </ul>
+        </div>
+        <ul class="tags" aria-label="Technologies"><li>Python</li><li>Flask</li><li>SQLite</li><li>REST</li><li>Git</li></ul>
+      </article>
+
+      <article class="proj">
+        <h3>Coolie Worker platform</h3>
+        <p class="label meta">Workforce management web app &middot; self-built</p>
+        <p class="sum">A web application for managing a daily-wage workforce: registering workers, allocating tasks, recording the work completed and calculating wages, all backed by a database.</p>
+        <div class="twocol">
+          <ul class="checks">
+            <li><strong>Worker registration</strong> and records</li>
+            <li><strong>Task allocation</strong> to registered workers</li>
+            <li><strong>Completed-work tracking</strong> per worker</li>
+            <li><strong>Wage calculation</strong> from the recorded work</li>
+          </ul>
+          <ul class="tags" style="margin-top:0" aria-label="Technologies"><li>Node.js</li><li>Express.js</li><li>SQLite</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience" aria-labelledby="exp-h">
+      <span class="label">Experience</span>
+      <h2 id="exp-h">Operations work</h2>
+      <p class="sec-intro">Three warehouse and logistics roles, each with accuracy and throughput targets to meet.</p>
+      <div class="timeline">
+        <div class="entry">
+          <div class="when">April 2026 to present</div>
+          <div>
+            <h3>Warehouse Associate</h3>
+            <p class="where">Amazon Logistics &middot; Exeter</p>
+            <ul>
+              <li>Pick, pack and scan customer orders with handheld scanners, working to daily productivity and accuracy targets.</li>
+              <li>Keep inventory accurate through careful scanning, handling and movement of products.</li>
+              <li>Load and unload goods, sort parcels and prepare orders for dispatch in a fast-paced, high-volume operation.</li>
+              <li>Resolve routine operational issues while keeping to productivity and quality standards, including during high workload and changing priorities.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="when">United Kingdom</div>
+          <div>
+            <h3>Warehouse Operative</h3>
+            <p class="where">Royal Mail</p>
+            <ul><li>Supported parcel sorting, processing and loading in a high-volume environment, keeping to accuracy standards and deadlines.</li></ul>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="when">United Kingdom</div>
+          <div>
+            <h3>Warehouse Operative and Stock Assistant</h3>
+            <p class="where">Marks &amp; Spencer</p>
+            <ul><li>Supported stock replenishment and inventory organisation, keeping stock records and handling accurate.</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" aria-labelledby="edu-h">
+      <span class="label">Education</span>
+      <h2 id="edu-h">Degrees</h2>
+      <div class="timeline">
+        <div class="entry">
+          <div class="when">2025 to 2026</div>
+          <div>
+            <h3>MSc Advanced Data Science</h3>
+            <p class="where">University of Exeter, United Kingdom</p>
+            <p class="txt">Research project: 69%. Machine Learning: 93%.</p>
+            <p class="txt">Modules: Deep Learning, Machine Learning, Statistical Modelling in Space and Time, Large Language Models and Applications, Generative AI Applications, Computer Vision, Bayesian Philosophy and Methods in Data Science, and Data Governance and Ethics.</p>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="when">2022 to 2025</div>
+          <div>
+            <h3>BSc Computer Science</h3>
+            <p class="where">University of Calicut, India &middot; Fathima Arts and Science College, Moothedam</p>
+            <p class="txt"><strong>Department Topper, 2022 to 2025.</strong> Certificate of Excellence from the Department of Computer Science, Fathima Arts and Science College (July 2025).</p>
+            <p class="txt">First Class, CGPA 6.575/10. Core Computer Science courses: CGPA 7.764, First Class with Distinction. Final year (Semester VI): CGPA 8.957, Grade A+. Coursework included Python, Data Structures using C, DBMS and RDBMS, Java, PHP web programming, Android programming, Operating Systems and Computer Networks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-h">
+      <span class="label">Skills</span>
+      <h2 id="skills-h">What I work with</h2>
+      <div class="skills">
+        <div><h3>Programming and data</h3><p>Python, SQL, JavaScript, Pandas, NumPy, Matplotlib, data cleaning, feature engineering, exploratory data analysis.</p></div>
+        <div><h3>Machine learning</h3><p>Time-series forecasting, ARIMA, LSTM, GRU, PatchTST, deep learning with PyTorch, foundation models, computer vision, model evaluation (MAE, RMSE, SMAPE).</p></div>
+        <div><h3>Generative AI</h3><p>Large language models, Hugging Face, Chronos, FAISS, natural language processing.</p></div>
+        <div><h3>Statistics</h3><p>Statistical and Bayesian modelling, Statsmodels, data governance and ethics.</p></div>
+        <div><h3>Software engineering</h3><p>Flask, Node.js, Express.js, REST APIs, SQLite, HTML, CSS, Git and GitHub.</p></div>
+        <div><h3>Tools and languages</h3><p>Jupyter, Google Colab, VS Code, Linux/WSL, basic AWS. Spoken: English, Malayalam, Hindi, Tamil and Urdu.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-h">
+      <span class="label">Contact</span>
+      <h2 id="contact-h">Get in touch</h2>
+      <p class="sec-intro">Based in Exeter, United Kingdom. Open to data science, data analysis and machine learning roles.</p>
+      <p class="big" id="mail-big">nmohammedfaiz01@gmail.com</p>
+      <div class="actions"><button class="btn" type="button" id="copy-mail-2">Copy email</button><span id="copy-status" class="label" role="status" aria-live="polite"></span></div>
+      <footer>&copy; Mohammed Faiz Nalakath</footer>
+    </section>
+  </main>
+</div>
+
+<script>
+(function () {
+  /* forecast-vs-actual illustration, drawn from one scale */
+  var svg = document.getElementById('chart');
+  var W = 520, H = 230, L = 10, R = 10, T = 14, B = 34, n = 120;
+  var iw = W - L - R, ih = H - T - B;
+  function X(i) { return L + (i / (n - 1)) * iw; }
+  function Y(v) { return T + (1 - v) * ih; }
+  function actual(i) {
+    var spike = i >= 98 && i <= 110 ? 0.3 * Math.exp(-Math.pow(i - 103, 2) / 5) : 0;
+    return 0.46 + 0.12 * Math.sin(i / 7) + 0.06 * Math.sin(i / 2.4 + 1) + spike;
+  }
+  function fcast(i) { return 0.46 + 0.11 * Math.sin((i - 1) / 7); }
+  function path(f) {
+    var d = [];
+    for (var i = 0; i < n; i++) d.push((i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(f(i)).toFixed(1));
+    return d.join('');
+  }
+  var out = '';
+  [0.25, 0.5, 0.75].forEach(function (v) {
+    out += '<line class="grid" x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '"/>';
+  });
+  var s1 = X(Math.round(0.7 * (n - 1))), s2 = X(Math.round(0.85 * (n - 1)));
+  out += '<line class="split" x1="' + s1.toFixed(1) + '" x2="' + s1.toFixed(1) + '" y1="' + T + '" y2="' + (H - B) + '"/>';
+  out += '<line class="split" x1="' + s2.toFixed(1) + '" x2="' + s2.toFixed(1) + '" y1="' + T + '" y2="' + (H - B) + '"/>';
+  out += '<path class="actual" d="' + path(actual) + '"/>';
+  out += '<path class="fcast" d="' + path(fcast) + '"/>';
+  var sx = X(103), sy = Y(actual(103));
+  out += '<circle class="dot" cx="' + sx.toFixed(1) + '" cy="' + sy.toFixed(1) + '" r="3.5"/>';
+  out += '<text class="note" x="' + (sx - 8).toFixed(1) + '" y="' + (sy - 4).toFixed(1) + '" text-anchor="end">spike missed</text>';
+  out += '<text x="' + L + '" y="' + (H - 12) + '">train</text>';
+  out += '<text x="' + (s1 + 4).toFixed(1) + '" y="' + (H - 12) + '">val</text>';
+  out += '<text x="' + (s2 + 4).toFixed(1) + '" y="' + (H - 12) + '">test</text>';
+  out += '<text x="' + (W - R) + '" y="' + (H - 1) + '" text-anchor="end">time, 5-minute steps</text>';
+  svg.innerHTML = out;
+
+  /* copy email */
+  var email = 'nmohammedfaiz01@gmail.com';
+  var status = document.getElementById('copy-status');
+  function done(ok) {
+    if (status) status.textContent = ok ? 'Email copied' : 'Select the address above to copy it';
+    setTimeout(function () { if (status) status.textContent = ''; }, 2500);
+  }
+  function selectText(id) {
+    try {
+      var el = document.getElementById(id), r = document.createRange();
+      r.selectNodeContents(el);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    } catch (e) {}
+  }
+  function copy(id) {
+    return function () {
+      try {
+        navigator.clipboard.writeText(email).then(function () { done(true); }, function () { selectText(id); done(false); });
+      } catch (e) { selectText(id); done(false); }
+    };
+  }
+  var b1 = document.getElementById('copy-mail'), b2 = document.getElementById('copy-mail-2');
+  if (b1) b1.addEventListener('click', copy('mail-text'));
+  if (b2) b2.addEventListener('click', copy('mail-big'));
+})();
+</script>
+
+</body></html>
